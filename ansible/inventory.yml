@@ -1,0 +1,5 @@
+all:
+  hosts:
+    web1:
+      ansible_connection: community.docker.docker
+
